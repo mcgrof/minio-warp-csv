@@ -54,3 +54,15 @@ during updates.
 
 Run `python3 plot_waf.py` to generate visualization graphs showing the WAF
 trends over time for both test scenarios.
+
+### Random Object Sizes
+
+![WAF Comparison - Random Objects](waf_random_objects.png)
+
+### Fixed 1 MiB Object Size
+
+![WAF Comparison - Fixed 1 MiB](waf_fixed_1mb.png)
+
+### Combined View
+
+![WAF Comparison - Both Scenarios](waf_comparison.png)
